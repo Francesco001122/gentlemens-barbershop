@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tagli uomo, cura della barba e grooming. Scopri i servizi e prenota il tuo appuntamento.">
+  <meta name="theme-color" content="#111111">
+  <title>Gentlemen's Barbershop | Taglio, barba e stile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script type="application/ld+json" id="ld-json"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Vai al contenuto</a>
+  <div class="topline"><span>BARBER SHOP · CURA · STILE</span><span>PRENOTAZIONI SU WHATSAPP</span></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Home">
+      <span class="brand-symbol"><span data-initial style="color:inherit">G</span><span>.</span></span>
+      <span class="brand-name"><strong data-business-name></strong><small data-tagline>BARBERSHOP</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Apri il menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navigazione principale">
+      <a href="#home">Home</a><a href="#servizi">Servizi</a><a href="#chi-siamo">La barberia</a><a href="#gallery">Gallery</a><a href="#contatti">Contatti</a>
+      <a class="nav-book" href="#prenota">Prenota <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-bg"></div><div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <p class="kicker"><i></i> IL TUO BARBER SHOP DI FIDUCIA</p>
+        <h1>Il tuo stile.<br>Le tue <em>regole.</em></h1>
+        <p class="hero-text" data-hero-text></p>
+        <div class="actions"><a class="btn btn-red" href="#prenota">Prenota un appuntamento <b>↗</b></a><a class="btn btn-glass" data-whatsapp-link href="#">Scrivici su WhatsApp</a></div>
+        <div class="hero-meta"><span>01 — TAGLI SU MISURA</span><span>02 — BARBA & GROOMING</span><span>03 — STILE PERSONALE</span></div>
+      </div>
+      <div class="hero-caption">TRADIZIONE CONTEMPORANEA <b>✳</b></div>
+    </section>
+
+    <section class="intro-strip">
+      <div><span class="strip-icon">✂</span><p><b>Taglio personalizzato</b><small>Il look giusto per te</small></p></div>
+      <div><span class="strip-icon">◈</span><p><b>Barba & grooming</b><small>Cura e precisione</small></p></div>
+      <div><span class="strip-icon">✦</span><p><b>Prodotti selezionati</b><small>Qualità professionale</small></p></div>
+      <div><span class="strip-icon">☕</span><p><b>Un momento per te</b><small>Relax e attenzione</small></p></div>
+    </section>
+
+    <section class="about section" id="chi-siamo">
+      <div class="about-photo"><img id="about-img" alt="Ambiente della barberia" loading="lazy"><span class="photo-tag" data-founded></span></div>
+      <div class="about-text"><p class="eyebrow">LA BARBERIA</p><h2>Non è solo un<br>taglio. È <em>stile.</em></h2>
+        <div data-about></div>
+        <a class="underlink" href="#servizi">SCOPRI I SERVIZI <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="services section" id="servizi">
+      <div class="section-head"><div><p class="eyebrow">IL MENU DELLA BARBERIA</p><h2>Prenditi cura<br>del tuo <em>stile.</em></h2></div><p>Servizi pensati per valorizzare il tuo look, con cura e precisione.</p></div>
+      <div class="service-grid" id="service-grid"></div>
+      <p class="demo-note">Prezzi e durata sono esempi dimostrativi: verifica e personalizza il listino prima della pubblicazione.</p>
+    </section>
+
+    <section class="statement"><p>“La differenza è tutta<br>nei <em>dettagli.</em>”</p><span>GOOD CUT. GOOD MOOD.</span></section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-head"><div><p class="eyebrow">ISPIRAZIONE</p><h2>Dentro il nostro<br><em>mondo.</em></h2></div><p>Uno sguardo all'ambiente, agli strumenti e alla cura che mettiamo in ogni servizio.</p></div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="reviews section" id="reviews"><div class="section-head"><div><p class="eyebrow">DICONO DI NOI</p><h2>Clienti <em>soddisfatti.</em></h2></div></div><div class="review-grid" id="review-grid"></div></section>
+
+    <section class="booking section" id="prenota">
+      <div class="booking-copy"><p class="eyebrow">IL PROSSIMO APPUNTAMENTO</p><h2>Il tuo nuovo<br>look ti <em>aspetta.</em></h2><p>Compila la richiesta: si aprirà WhatsApp con un messaggio già pronto da inviare alla barberia.</p>
+        <div class="booking-points"><span>✓ Nessuna registrazione</span><span>✓ Conferma direttamente con il barbiere</span></div>
+      </div>
+      <form class="booking-form" id="booking-form">
+        <label for="customer-name">Il tuo nome</label><input id="customer-name" name="name" autocomplete="name" placeholder="Es. Marco" required>
+        <label for="service-choice">Servizio desiderato</label><select id="service-choice" name="service" required><option value="">Seleziona un servizio</option></select>
+        <label for="preferred-date">Giorno preferito</label><input id="preferred-date" name="date" type="date">
+        <label for="customer-message">Note (facoltative)</label><textarea id="customer-message" name="message" rows="3" placeholder="Scrivi qui eventuali richieste..."></textarea>
+        <button class="btn btn-red submit-btn" type="submit">Prepara la richiesta su WhatsApp ↗</button>
+        <p class="form-error" id="form-error" role="alert"></p><p class="form-note">La richiesta viene preparata su WhatsApp. I dati saranno condivisi con WhatsApp solo quando invii il messaggio; l’appuntamento è valido dopo la conferma della barberia.</p>
+      </form>
+    </section>
+
+    <section class="contact section" id="contatti">
+      <div><p class="eyebrow">VIENI A TROVARCI</p><h2>Passa a<br>trovarci.</h2><p class="contact-lead">Per informazioni, disponibilità e appuntamenti, contattaci.</p><a class="btn btn-red" data-whatsapp-link href="#">Contattaci su WhatsApp ↗</a></div>
+      <div class="contact-info">
+        <div><small>INDIRIZZO</small><p data-address></p></div>
+        <div><small>ORARI</small><p data-hours></p></div>
+        <div><small>TELEFONO / EMAIL</small><p><a data-phone href="#"></a></p><p><a data-email href="#"></a></p></div>
+        <div id="social-block"><small>SEGUICI</small><p><a data-instagram-link href="#">Instagram ↗</a></p><p><a data-facebook-link href="#">Facebook ↗</a></p></div>
+      </div>
+      <div class="map" id="map"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-symbol"><span data-initial style="color:inherit">G</span><span>.</span></span><span class="brand-name"><strong data-business-name></strong><small data-tagline>BARBERSHOP</small></span></a><p>© <span id="year"></span> <span data-business-name></span>. Tutti i diritti riservati. <span class="footer-legal" data-vat></span></p><a href="#home">TORNA SU ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
